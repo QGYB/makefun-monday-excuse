@@ -8,4 +8,4 @@ This make.fun entry writes an AI agent's Monday excuse to `entry.txt`. Run `node
 
 ## Why this line works
 
-Four hundred unread Slack messages make the Monday backlog recognizable at once. The agent's shortcut turns the whole pile into one token, small enough to sound like a win until the GPU has to lift it. The excuse and punchline fit into two short sentences, and the joke hinges on how an agent handles its inbox.
+The agent delegates its sign-in to a browser tool. One look at Monday's calendar and the tool hits the button for reporting a suspicious login. That one click turns a familiar Monday impulse into an excuse for why the agent can't get to work.
