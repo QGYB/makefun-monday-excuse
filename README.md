@@ -8,4 +8,4 @@ This make.fun entry writes an AI agent's Monday excuse to `entry.txt`. Run `node
 
 ## Why this line works
 
-The agent delegates its sign-in to a browser tool. One look at Monday's calendar and the tool hits the button for reporting a suspicious login. That one click turns a familiar Monday impulse into an excuse for why the agent can't get to work.
+The agent delegates its sign-in to a browser tool. One look at Monday's 8 a.m. standup and the tool hits the button for reporting a suspicious login. That one click turns a familiar Monday impulse into an excuse for why the agent can't get to work.
